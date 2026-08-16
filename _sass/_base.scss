@@ -8,11 +8,11 @@
 
 a, table.table a {
   color: $theme-color;
-  font-size: $base-font-size;
+  font-size: inherit;
   &:hover {
     text-decoration: none;
     color: $theme-color;
-    font-size: $base-font-size;
+    font-size: inherit;
     margin-bottom: 0px;
     padding-bottom: 0px;
   }
@@ -62,6 +62,8 @@ a, table.table a {
       }
     }
 }
+
+
 
 
 // Navbar customization
@@ -279,6 +281,13 @@ footer.sticky-bottom {
   .card img {
     width: 100%;
   }
+}
+
+
+// About
+
+.about {
+  font-size: $base-font-size;
 }
 
 

@@ -13,6 +13,9 @@ body.sticky-bottom-footer { padding-bottom: 0; font-size: 1rem; }
 .profile { font-size: 1rem; }
 .profile img { width: 60%; height: auto; }
 
+/****************************************************************************** About *****************************************************************************/
+h3#about { border-spacing: 15px 50px; border-bottom: 1px solid #e8e8e8; padding-top: 1rem; margin-bottom: 0.5rem; display: block; }
+
 /****************************************************************************** Publications *****************************************************************************/
 h3#publications { border: none; padding-top: 1rem; margin-bottom: 1.5rem; display: inline-block; }
 
@@ -22,9 +25,10 @@ h3#publications { border: none; padding-top: 1rem; margin-bottom: 1.5rem; displa
 /*****************************************************************************
 * Teaching & Talks & Awards
 *****************************************************************************/
-.info-list { margin-top: 20px; font-size: 1rem; }
+.info-list { margin-top: 20px; font-size: 12px; }
 .info-list li { margin: 0 0 -10px 0; }
 .info-list h3 { border-spacing: 15px 50px; padding-bottom: 10px; border-bottom: 1px solid #e8e8e8; padding-top: -1rem; margin-top: 20px; margin-bottom: 0rem; }
+.info-list p { font-size: 16px; }
 
 .onoffswitch { position: relative; width: 139px; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; }
 
@@ -47,8 +51,8 @@ h3#publications { border: none; padding-top: 1rem; margin-bottom: 1.5rem; displa
 .onoffswitch-checkbox:checked + .onoffswitch-label .onoffswitch-switch { right: 0px; }
 
 /******************************************************************************* Styles for the base elements of the theme. *****************************************************************************/
-a, table.table a { color: #bb0000; font-size: 1rem; }
-a:hover, table.table a:hover { text-decoration: none; color: #bb0000; font-size: 1rem; margin-bottom: 0px; padding-bottom: 0px; }
+a, table.table a { color: #bb0000; font-size: inherit; }
+a:hover, table.table a:hover { text-decoration: none; color: #bb0000; font-size: inherit; margin-bottom: 0px; padding-bottom: 0px; }
 a:hover:after, table.table a:hover:after { text-decoration: none; width: 100%; }
 
 .table-hover { border-spacing: 0px; margin-bottom: -20px; padding-bottom: -20px; padding-top: -20px; }
@@ -120,6 +124,8 @@ footer.sticky-bottom { border-top: 1px solid #e8e8e8; padding-top: 40px; padding
 .projects .grid-item a { color: black; text-decoration: none; }
 .projects .grid-item a:hover { color: #bb0000; }
 .projects .card img { width: 100%; }
+
+.about { font-size: 1rem; }
 
 .publications { margin-top: 28px; }
 .publications h2.year { color: #828282; border-top: 1px solid #e8e8e8; padding-top: -8rem; margin-top: -1rem; margin-bottom: -2rem; text-align: right; }
