@@ -20,14 +20,14 @@
       <span class="author">
         {% for author in entry.author_array %}
           {% if forloop.length == 1 %}
-            {% if author.last == site.scholar.last_name %}
+            {% if author.first == site.scholar.first_name %}
               <ins><strong>{{author.first}} {{author.last}}</strong></ins>
             {% else %}
               {{author.first}} {{author.last}}
             {% endif %}
           {% else %}
             {% unless forloop.last %}
-              {% if author.last == site.scholar.last_name %}
+              {% if author.first == site.scholar.first_name %}
                 <ins><strong>{{author.first}} {{author.last}}</strong></ins>,
               {% else %}
                 {% if site.data.coauthors[author.last] %}
@@ -37,7 +37,7 @@
                 {% endif %}
               {% endif %}
             {% else %}
-              {% if author.last == site.scholar.last_name %}
+              {% if author.first == site.scholar.first_name %}
                 and <ins><strong>{{author.first}} {{author.last}}</strong></ins>
               {% else %}
                 {% if site.data.coauthors[author.last] %}
